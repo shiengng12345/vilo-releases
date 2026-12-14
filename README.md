@@ -5,8 +5,8 @@ Vilo is a code editor for Macs with Apple silicon.
 ## Install
 
 Download `Vilo_aarch64.dmg` from the [latest release](../../releases/latest), open it and drag
-Vilo to Applications. Vilo isn't notarized by Apple yet, so the first time you open it macOS
-stops it: open System Settings › Privacy & Security and click Open Anyway.
+Vilo to Applications. Apple has checked Vilo, so the first time you open it macOS only asks
+whether to open an app downloaded from the internet: click Open.
 
 ## Updates
 
@@ -18,3 +18,4 @@ developer signed it as the copy you have, and installs it. To have Vilo check on
 
 Each release carries the source code it was built from, `vilo-<version>-source.tar.gz`. Vilo is
 licensed under the GNU General Public License, version 3; see LICENSE.
+
