@@ -18,4 +18,3 @@ developer signed it as the copy you have, and installs it. To have Vilo check on
 
 Each release carries the source code it was built from, `vilo-<version>-source.tar.gz`. Vilo is
 licensed under the GNU General Public License, version 3; see LICENSE.
-
